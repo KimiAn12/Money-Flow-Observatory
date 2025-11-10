@@ -1,0 +1,60 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Backend
+backend/venv/
+backend/env/
+backend/.venv
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.pyd
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+backend/data/
+backend/*.log
+backend/*.parquet
+backend/*.csv
+backend/.env
+backend/.env.local
+
+# Scripts
+scripts/.env
+scripts/.env.local
+scripts/__pycache__/
+scripts/*.pyc
+
+# Data files (keep frontend/public/data/ for JSON files)
+# But ignore large files
+*.parquet
+*.csv
+!frontend/public/data/*.json
+
